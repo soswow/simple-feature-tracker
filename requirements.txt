@@ -1,0 +1,5 @@
+# PySide6 pulls in Essentials + Addons; Essentials alone is enough for this app
+# but the metapackage is the usual install target.
+PySide6==6.11.1
+opencv-python==5.0.0.93
+numpy==2.5.1
