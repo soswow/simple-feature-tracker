@@ -2,6 +2,10 @@
 
 Desktop app for tracking features across a folder of image frames using OpenCV template matching (object window + search window), with a PySide6 UI.
 
+| App in action | Research from exported CSV |
+| --- | --- |
+| ![Simple Feature Tracker UI tracking points on a landspeeder plate](docs/app-screenshot.png) | ![Google Sheets chart of Y-per-frame motion from exported tracks](docs/sheets-graph.png) |
+
 ## Features
 
 - Open a folder of frames (PNG/JPEG/TIFF/…)
